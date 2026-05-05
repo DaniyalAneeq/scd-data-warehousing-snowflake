@@ -1,0 +1,9 @@
+sudo yum update y
+sudo yum install docker
+sudo yum install y libxcryptcompat
+sudo curl L "https://github.com/docker/compose/releases/download/1.29.1/dockercompose$(uname s)$(uname m)" o /usr/local/bin/dockercompose
+sudo chmod +x /usr/local/bin/dockercompose
+sudo gpasswd a $USER docker
+newgrp docker
+sudo systemctl start docker
+sudo systemctl stop docker
